@@ -45,12 +45,12 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@iconify-json/mdi": "^1.2.3",
-    "@iconify-json/tabler": "^1.2.51",
+    "@iconify-json/tabler": "^1.2.52",
     "@pagefind/default-ui": "^1.6.0",
     "@shikijs/transformers": "^4.6.1",
     "@tailwindcss/typography": "^0.5.20",
     "@types/lodash.kebabcase": "^4.1.9",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "globals": "^17.15.0",
@@ -59,7 +59,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
   }
 }
