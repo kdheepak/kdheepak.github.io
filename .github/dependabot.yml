@@ -31,6 +31,10 @@ updates:
         applies-to: security-updates
         patterns:
           - "*"
+    ignore:
+      # @astrojs/check and typescript-eslint do not support later versions.
+      - dependency-name: "typescript"
+        versions: [">=6.1.0"]
     cooldown:
       default-days: 7
       semver-major-days: 21
