@@ -74,8 +74,13 @@ const extractLanguageFromFenceInfo = (lang, meta) => {
   return null;
 };
 
+const isEmptyCodeBlock = node => node?.type === "code" && !node.value.trim();
+
 const transformChildren = parent => {
   if (!parent || !Array.isArray(parent.children)) return;
+
+  // expressive-code crashes on an empty code block, such as an unused marimo cell.
+  parent.children = parent.children.filter(child => !isEmptyCodeBlock(child));
 
   for (const child of parent.children) {
     if (child?.type === "code") {
